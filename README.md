@@ -15,6 +15,8 @@ Thus the answer is affirmative for **all deterministic tree balls**, and even wi
 * [Rates and cyclic balls](rates.md) gives a power rate for compact uniformly perfect supports with two-sided power bounds on the masses of small balls. Examples include the middle-thirds Cantor law and singular biased binary expansions. For these laws the power rate still holds at cycle rank at most $r^c$ with $c=c(D,F)>0$ sufficiently small. Estimate (15) handles general atomless laws. For exponential weights (17) gives $C\exp(-c r+C k)$ at cycle rank $k$, allowing an exponential rate up to $c' r$ cycles for sufficiently small $c'>0$. This last estimate also permits replacing the cycle rank by a count along individual paths.
 * [Active paths](paths.md) proves the exponential estimate for subcubic graphs in (21). Interpolating all terminal values by one parameter gives an exact derivative along a single path. Changing variables on that path produces a factor $2^{-r}$. At a positive fraction of its branching steps we can apply independent necessary tests to gain a further exponential factor.
 
+* [An operator criterion](operator.md) handles graphs with arbitrary cycles and no moment assumption. A symmetric integral operator controls propagation of a possible interval of deletion costs along one path. For operator norm at most $1/(D-1)$ we get an exponential term plus the concentration function of the weights at an exponentially small scale. The equality case uses the number of unvisited neighbors and a competition test. Examples include all exponential mixtures in maximum degree three and specific Pareto and singular laws at every degree bound.
+
 ## Relation to previous work
 
 [Lam and Sen, Question 1.2 and Theorems 1.3–1.4](https://arxiv.org/pdf/2511.18861#page=2) give the question, exponential decay for exponential weights on tree balls and a polynomial bound for exponential weights on general graphs of maximum degree three. [Kang and Liu, Theorem 1 and §4](https://arxiv.org/pdf/2603.19003#page=2) concern uniqueness and locality on independently weighted unimodular Bienaymé–Galton–Watson trees. [Jing, Lam and Sen](https://arxiv.org/abs/2609.39219) study perturbative estimates and fluctuations for exponential weights.
@@ -23,6 +25,6 @@ Thus the answer is affirmative for **all deterministic tree balls**, and even wi
 
 ## Reproduction and credits
 
-This is an analytic proof for expert review. The extra estimate (17) rederives the exponential transform used by Lam and Sen. Read [comparison.md](comparison.md) first, then [rates.md](rates.md) and [paths.md](paths.md). The [work log](log.md) records the checks. No computational assumption or checker is needed. See [licensing](LICENSE.md).
+This is an analytic proof for expert review. The extra estimate (17) rederives the exponential transform used by Lam and Sen. Read [comparison.md](comparison.md) first, then [rates.md](rates.md), [paths.md](paths.md) and [operator.md](operator.md). The [work log](log.md) records the checks. No computational assumption or checker is needed. See [licensing](LICENSE.md).
 
 Jacob Damböck initiated the project and authorized autonomous research and publication. OpenAI Codex (GPT-6, including collaborating agents) developed the new argument, wrote the materials and performed the checks. No independent human proof verification is claimed.
