@@ -9,7 +9,7 @@ $$
         |E(B_r(e))|-|V(B_r(e))|+1\le k}}
                       \rho_r(G,e)=0 .
 $$
-Thus the answer is affirmative for **all deterministic tree balls**, and even with bounded cycle rank. The weight law can be singular, can have gaps at every scale and need not have moments. No regularity of branching is required. We also prove **exponential decay on every graph of maximum degree at most three for exponential weights**, improving the previous polynomial bound. The unrestricted supremum for all $D,F$ remains open here.
+Thus the answer is affirmative for **all deterministic tree balls**, and even with bounded cycle rank. The weight law can be singular, can have gaps at every scale and need not have moments. No regularity of branching is required. We also prove **exponential decay on every simple graph of maximum degree at most four for exponential weights**, including arbitrary cycles. This improves the polynomial bound in degree three and extends the range to degree four. The unrestricted supremum for all $D,F$ remains open here.
 
 * [Comparison on trees](comparison.md) gives a distribution-dependent rate in (11)–(12). Compare the distribution functions of the lower and upper matching messages at a positive shift. Large shifts already have contraction. To make small positive errors contract at any fixed shift, perturb a path of edge weights within the support until its last threshold lies just below the smallest possible message. The resulting strictly negative comparison propagates back to its starting point. Decreasing the shift in steps proves uniform decay.
 * [Rates and cyclic balls](rates.md) gives a power rate for compact uniformly perfect supports with two-sided power bounds on the masses of small balls. Examples include the middle-thirds Cantor law and singular biased binary expansions. For these laws the power rate still holds at cycle rank at most $r^c$ with $c=c(D,F)>0$ sufficiently small. Estimate (15) handles general atomless laws. For exponential weights (17) gives $C\exp(-c r+C k)$ at cycle rank $k$, allowing an exponential rate up to $c' r$ cycles for sufficiently small $c'>0$. This last estimate also permits replacing the cycle rank by a count along individual paths.
@@ -19,6 +19,9 @@ Thus the answer is affirmative for **all deterministic tree balls**, and even wi
 
 * [Square lattice](square.md) gives exponential decay bounded by $C(5977/6000)^r$ on **every subgraph of the square grid** for exponential weights. Switching prefixes of the alternating path of two optimal matchings gives simultaneous restrictions on all contacts at each outside neighbor. Integrating their weights and counting walks with missing grid edges leads to the explicit factor.
 
+* [Degree four on bipartite graphs](bipartite.md) obtains the factor $(3/2)\exp(-0.4056)<1$ by keeping the gain from one extra exchange after exposing a neighbor of the path. This includes graphs of exponential volume growth.
+* [All graphs up to degree four](four.md) gives the same factor without a bipartiteness assumption. Chords making odd cycles need a weaker estimate. We retain at most one chord per terminal vertex, compare repeated uses of coordinates by differentiating one factor at a time and charge the losses to unused moves in the path count.
+
 ## Relation to previous work
 
 [Lam and Sen, Question 1.2 and Theorems 1.3–1.4](https://arxiv.org/pdf/2511.18861#page=2) give the question, exponential decay for exponential weights on tree balls and a polynomial bound for exponential weights on general graphs of maximum degree three. [Kang and Liu, Theorem 1 and §4](https://arxiv.org/pdf/2603.19003#page=2) concern uniqueness and locality on independently weighted unimodular Bienaymé–Galton–Watson trees. [Jing, Lam and Sen](https://arxiv.org/abs/2609.39219) study perturbative estimates and fluctuations for exponential weights.
@@ -27,6 +30,6 @@ Thus the answer is affirmative for **all deterministic tree balls**, and even wi
 
 ## Reproduction and credits
 
-This is an analytic proof for expert review. The extra estimate (17) rederives the exponential transform used by Lam and Sen. Read [comparison.md](comparison.md) first, then [rates.md](rates.md), [paths.md](paths.md), [operator.md](operator.md) and [square.md](square.md). The [work log](log.md) records the checks. No computational assumption or checker is needed. See [licensing](LICENSE.md).
+This is an analytic proof for expert review. The extra estimate (17) rederives the exponential transform used by Lam and Sen. Read [comparison.md](comparison.md) first, then [rates.md](rates.md), [paths.md](paths.md), [operator.md](operator.md), [square.md](square.md), [bipartite.md](bipartite.md) and [four.md](four.md). The [work log](log.md) records the checks. No computational assumption or checker is needed. See [licensing](LICENSE.md).
 
 Jacob Damböck initiated the project and authorized autonomous research and publication. OpenAI Codex (GPT-6, including collaborating agents) developed the new argument, wrote the materials and performed the checks. No independent human proof verification is claimed.
