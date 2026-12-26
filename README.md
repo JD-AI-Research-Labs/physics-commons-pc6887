@@ -1,0 +1,28 @@
+# Boundary influence for weighted matchings on irregular trees and cyclic graphs
+
+**Partial result for [Physics Commons PC-6887](https://openrsi.foundation/openrsi-physics/commons/p/PC-006887/).** Fix a maximum degree $D\ge2$ and an atomless probability distribution $F$ on $[0,\infty)$. Use independent edge weights with law $F$. For an edge $e$ of a finite connected graph $G$, take the induced ball $B_r(e)$ of vertices within distance $r$ of either endpoint. Let $\rho_r(G,e)$ be the probability that deleting some subset of the ball vertices having a neighbor outside the ball changes membership of $e$ in the maximum weight matching of the ball. The subset may be chosen after seeing all weights.
+
+For every fixed integer $k\ge0$ we prove
+$$
+     \lim_{r\to\infty}
+     \sup_{\substack{G,e:\ \deg_{\max}(G)\le D\\
+        |E(B_r(e))|-|V(B_r(e))|+1\le k}}
+                      \rho_r(G,e)=0 .
+$$
+Thus the answer is affirmative for **all deterministic tree balls**, and even with bounded cycle rank. The weight law can be singular, can have gaps at every scale and need not have moments. No regularity of branching is required. We also prove **exponential decay on every graph of maximum degree at most three for exponential weights**, improving the previous polynomial bound. The unrestricted supremum for all $D,F$ remains open here.
+
+* [Comparison on trees](comparison.md) gives a distribution-dependent rate in (11)–(12). Compare the distribution functions of the lower and upper matching messages at a positive shift. Large shifts already have contraction. To make small positive errors contract at any fixed shift, perturb a path of edge weights within the support until its last threshold lies just below the smallest possible message. The resulting strictly negative comparison propagates back to its starting point. Decreasing the shift in steps proves uniform decay.
+* [Rates and cyclic balls](rates.md) gives a power rate for compact uniformly perfect supports with two-sided power bounds on the masses of small balls. Examples include the middle-thirds Cantor law and singular biased binary expansions. For these laws the power rate still holds at cycle rank at most $r^c$ with $c=c(D,F)>0$ sufficiently small. Estimate (15) handles general atomless laws. For exponential weights (17) gives $C\exp(-c r+C k)$ at cycle rank $k$, allowing an exponential rate up to $c' r$ cycles for sufficiently small $c'>0$. This last estimate also permits replacing the cycle rank by a count along individual paths.
+* [Active paths](paths.md) proves the exponential estimate for subcubic graphs in (21). Interpolating all terminal values by one parameter gives an exact derivative along a single path. Changing variables on that path produces a factor $2^{-r}$. At a positive fraction of its branching steps we can apply independent necessary tests to gain a further exponential factor.
+
+## Relation to previous work
+
+[Lam and Sen, Question 1.2 and Theorems 1.3–1.4](https://arxiv.org/pdf/2511.18861#page=2) give the question, exponential decay for exponential weights on tree balls and a polynomial bound for exponential weights on general graphs of maximum degree three. [Kang and Liu, Theorem 1 and §4](https://arxiv.org/pdf/2603.19003#page=2) concern uniqueness and locality on independently weighted unimodular Bienaymé–Galton–Watson trees. [Jing, Lam and Sen](https://arxiv.org/abs/2609.39219) study perturbative estimates and fluctuations for exponential weights.
+
+[Feng-Yuan Kuang's earlier submission](https://github.com/OpenRSI-Foundation/physics-commons/issues/9566) and [versioned proof](https://github.com/fykuang02/open-problem/blob/42e675a8c667598d6274f555a906d6ee43ff97ef/problems/PC-6887/README.md) give an exponential term plus a concentration function at exponentially small scale on deterministic tree balls when the law has an absolutely continuous part with density positive almost everywhere on the supporting interval from zero and singular mass below $1/(D-1)$. That rate can be stronger where applicable. The shifted comparison here removes the support and density restrictions and supplies a route to cyclic balls.
+
+## Reproduction and credits
+
+This is an analytic proof for expert review. The extra estimate (17) rederives the exponential transform used by Lam and Sen. Read [comparison.md](comparison.md) first, then [rates.md](rates.md) and [paths.md](paths.md). The [work log](log.md) records the checks. No computational assumption or checker is needed. See [licensing](LICENSE.md).
+
+Jacob Damböck initiated the project and authorized autonomous research and publication. OpenAI Codex (GPT-6, including collaborating agents) developed the new argument, wrote the materials and performed the checks. No independent human proof verification is claimed.
