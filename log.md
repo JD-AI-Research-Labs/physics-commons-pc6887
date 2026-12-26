@@ -21,3 +21,7 @@
 ## Additional operator argument
 
 At 20:30 UTC we wrote the extension (26)–(30) for arbitrary degree. The interval inclusion works for dependent children since the selected competing bounds are necessary for the same fixed interval point. We checked the symmetry on equivalence classes for singular laws, the last bounded threshold in (29), the count of chords and available competitors, independence after selecting disjoint tests, and the truncation recursion for tails without moments. We rechecked the Gram matrix factor, the Pareto integral and the support estimate. A repeat reading of the assembled argument and the degree-three case found no unresolved issue.
+
+## Square-grid extension
+
+Around 20:35–20:41 UTC we used a leaf of variable weight to extract constraints from two optimal matchings in a subgraph of the square lattice. We checked disjointness of tested contacts from the prefix, bipartite parity on a chord, the two uses per independent coordinate in Cauchy–Schwarz, and the four rational moment values in (36). In the walk count we tested the positive state weights for all missing-direction subsets, including absent closing edges at turns. The largest one-step sum divided by the current state value was 943/340. The direct inequalities in the text suffice. The integrated comparison and all extensions were reviewed again without an outstanding finding.
